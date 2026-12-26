@@ -1,0 +1,14 @@
+Time resolution is 1 ps
+Note: >>> [LCD Dong 1]: "ARTY A7-35T FPGA"
+Time: 10821235 ns  Iteration: 3  Process: /tb_top_lcd_i2c1/line__54  File: C:/Users/Admin/Documents/ttcs2/ttcs2.srcs/sim_1/new/tb_top_lcd_i2c1.vhd
+Note: >>> [LCD Dong 2]: "I2C LCD PCF8574 "
+Time: 18826875 ns  Iteration: 3  Process: /tb_top_lcd_i2c1/line__54  File: C:/Users/Admin/Documents/ttcs2/ttcs2.srcs/sim_1/new/tb_top_lcd_i2c1.vhd
+Note: ========================================================
+Time: 18847005 ns  Iteration: 0  Process: /tb_top_lcd_i2c1/stim_proc  File: C:/Users/Admin/Documents/ttcs2/ttcs2.srcs/sim_1/new/tb_top_lcd_i2c1.vhd
+Note: KET QUA: THANH CONG! Da gui xong 2 dong, khong loi NACK.
+Time: 18847005 ns  Iteration: 0  Process: /tb_top_lcd_i2c1/stim_proc  File: C:/Users/Admin/Documents/ttcs2/ttcs2.srcs/sim_1/new/tb_top_lcd_i2c1.vhd
+Note: ========================================================
+Time: 18847005 ns  Iteration: 0  Process: /tb_top_lcd_i2c1/stim_proc  File: C:/Users/Admin/Documents/ttcs2/ttcs2.srcs/sim_1/new/tb_top_lcd_i2c1.vhd
+Failure: Ket thuc mo phong.
+Time: 18847005 ns  Iteration: 0  Process: /tb_top_lcd_i2c1/stim_proc  File: C:/Users/Admin/Documents/ttcs2/ttcs2.srcs/sim_1/new/tb_top_lcd_i2c1.vhd
+$finish called at time : 18847005 ns : File "C:/Users/Admin/Documents/ttcs2/ttcs2.srcs/sim_1/new/tb_top_lcd_i2c1.vhd" Line 152
