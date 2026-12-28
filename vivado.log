@@ -1,0 +1,37 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 09-nov-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Sat Dec 26 18:59:53 2026
+# Process ID         : 21764
+# Current directory  : C:/Users/Admin/Documents/ttcs2
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent18504 C:\Users\Admin\Documents\ttcs2\ttcs2.xpr
+# Log file           : C:/Users/Admin/Documents/ttcs2/vivado.log
+# Journal file       : C:/Users/Admin/Documents/ttcs2\vivado.jou
+# Running On         : DESKTOP-IR4RKO5
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12450H
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16866 MB
+# Swap memory        : 2952 MB
+# Total Virtual      : 19819 MB
+# Available Virtual  : 6820 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/Admin/Documents/ttcs2/ttcs2.xpr
+INFO: [Project 1-313] Project file moved from 'C:/Users/Admin/Downloads/INTR_Timer/ttcs2' since last save.
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/Users/Admin/Documents/ttcs2/ttcs2.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2026.1/Vivado/data/ip'.
+open_project: Time (s): cpu = 00:00:29 ; elapsed = 00:00:19 . Memory (MB): peak = 1760.340 ; gain = 372.094
+update_compile_order -fileset sources_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Sat Dec 26 19:02:01 2026...

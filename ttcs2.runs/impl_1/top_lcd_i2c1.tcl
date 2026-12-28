@@ -1,5 +1,5 @@
 namespace eval ::optrace {
-  variable script "C:/Users/Admin/Downloads/INTR_Timer/ttcs2/ttcs2.runs/impl_1/top_lcd_i2c1.tcl"
+  variable script "C:/Users/Admin/Documents/ttcs2/ttcs2.runs/impl_1/top_lcd_i2c1.tcl"
   variable category "vivado_impl"
 }
 
@@ -106,6 +106,7 @@ set rc [catch {
   create_msg_db init_design.pb
   set_param general.usePosixSpawnForFork 1
   set_param chipscope.maxJobs 3
+  set_param xicom.use_bs_reader 1
   set_param runs.launchOptions { -jobs 6  }
 OPTRACE "create in-memory project" START { }
   create_project -in_memory -part xc7a35ticsg324-1L
@@ -114,15 +115,15 @@ OPTRACE "create in-memory project" START { }
   set_param project.singleFileAddWarning.threshold 0
 OPTRACE "create in-memory project" END { }
 OPTRACE "set parameters" START { }
-  set_property webtalk.parent_dir C:/Users/Admin/Downloads/INTR_Timer/ttcs2/ttcs2.cache/wt [current_project]
-  set_property parent.project_path C:/Users/Admin/Downloads/INTR_Timer/ttcs2/ttcs2.xpr [current_project]
-  set_property ip_output_repo C:/Users/Admin/Downloads/INTR_Timer/ttcs2/ttcs2.cache/ip [current_project]
+  set_property webtalk.parent_dir C:/Users/Admin/Documents/ttcs2/ttcs2.cache/wt [current_project]
+  set_property parent.project_path C:/Users/Admin/Documents/ttcs2/ttcs2.xpr [current_project]
+  set_property ip_output_repo C:/Users/Admin/Documents/ttcs2/ttcs2.cache/ip [current_project]
   set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "set parameters" END { }
 OPTRACE "add files" START { }
-  add_files -quiet C:/Users/Admin/Downloads/INTR_Timer/ttcs2/ttcs2.runs/synth_1/top_lcd_i2c1.dcp
+  add_files -quiet C:/Users/Admin/Documents/ttcs2/ttcs2.runs/synth_1/top_lcd_i2c1.dcp
 OPTRACE "read constraints: implementation" START { }
-  read_xdc C:/Users/Admin/Downloads/INTR_Timer/ttcs2/ttcs2.srcs/constrs_1/new/fix.xdc
+  read_xdc C:/Users/Admin/Documents/ttcs2/ttcs2.srcs/constrs_1/new/fix.xdc
 OPTRACE "read constraints: implementation" END { }
 OPTRACE "read constraints: implementation_pre" START { }
 OPTRACE "read constraints: implementation_pre" END { }

@@ -3,12 +3,12 @@
 # SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
 # IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
 # SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
-# Start of session at: Thu Dec 10 15:29:09 2026
-# Process ID         : 9736
-# Current directory  : C:/Users/Admin/Downloads/INTR_Timer/ttcs2/ttcs2.runs/impl_1
+# Start of session at: Mon Dec 28 10:30:07 2026
+# Process ID         : 15280
+# Current directory  : C:/Users/Admin/Documents/ttcs2/ttcs2.runs/impl_1
 # Command line       : vivado.exe -log top_lcd_i2c1.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source top_lcd_i2c1.tcl -notrace
-# Log file           : C:/Users/Admin/Downloads/INTR_Timer/ttcs2/ttcs2.runs/impl_1/top_lcd_i2c1.vdi
-# Journal file       : C:/Users/Admin/Downloads/INTR_Timer/ttcs2/ttcs2.runs/impl_1\vivado.jou
+# Log file           : C:/Users/Admin/Documents/ttcs2/ttcs2.runs/impl_1/top_lcd_i2c1.vdi
+# Journal file       : C:/Users/Admin/Documents/ttcs2/ttcs2.runs/impl_1\vivado.jou
 # Running On         : DESKTOP-IR4RKO5
 # Platform           : Windows 11
 # Operating System   : 26300
@@ -17,8 +17,8 @@
 # CPU Physical cores : 8
 # CPU Logical cores  : 12
 # Host memory        : 16866 MB
-# Swap memory        : 1412 MB
-# Total Virtual      : 18278 MB
-# Available Virtual  : 4505 MB
+# Swap memory        : 2952 MB
+# Total Virtual      : 19819 MB
+# Available Virtual  : 7941 MB
 #-----------------------------------------------------------
 source top_lcd_i2c1.tcl -notrace

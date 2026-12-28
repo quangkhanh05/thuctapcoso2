@@ -4,7 +4,7 @@
 <!-- Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.                   -->
 <!-- Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.   -->
 
-<Project Product="Vivado" Version="7" Minor="72" Path="C:/Users/Admin/Downloads/INTR_Timer/ttcs2/ttcs2.xpr">
+<Project Product="Vivado" Version="7" Minor="72" Path="C:/Users/Admin/Documents/ttcs2/ttcs2.xpr">
   <DefaultLaunch Dir="$PRUNDIR"/>
   <Configuration>
     <Option Name="Id" Val="e8b0a9ff70f44c929e6988096c613fdc"/>

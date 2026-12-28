@@ -26,30 +26,33 @@ architecture Behavioral of lcd_pcf8574_driver is
     constant C_WRITE : std_logic_vector(1 downto 0) := "01";
     constant C_STOP  : std_logic_vector(1 downto 0) := "10";
 
-    constant LAST_IDX : integer := 39;
+    constant LAST_IDX : integer := 41;
     type rom_type is array (0 to LAST_IDX) of std_logic_vector(8 downto 0);
 
     constant ROM : rom_type := (
-        0  => '0' & x"33",
-        1  => '0' & x"32",
-        2  => '0' & x"28",
-        3  => '0' & x"0C",
-        4  => '0' & x"06",
-        5  => '0' & x"01",
+        -- Khởi tạo chuẩn HD44780 (4 lệnh 0..3 chỉ gửi 4 bit cao)
+        0  => '0' & x"30", -- Lần 1: ép 8-bit
+        1  => '0' & x"30", -- Lần 2: ép 8-bit
+        2  => '0' & x"30", -- Lần 3: ép 8-bit
+        3  => '0' & x"20", -- Chuyển sang chế độ 4-bit
+        4  => '0' & x"28", -- 4-bit, 2 dòng, font 5x8
+        5  => '0' & x"0C", -- Bật hiển thị, tắt con trỏ
+        6  => '0' & x"06", -- Tự tăng con trỏ
+        7  => '0' & x"01", -- Xóa màn hình
 
         -- Dòng 1 (0x80): "ARTY A7-35T FPGA"
-        6  => '0' & x"80",
-        7  => '1' & x"41", 8  => '1' & x"52", 9  => '1' & x"54", 10 => '1' & x"59",
-        11 => '1' & x"20", 12 => '1' & x"41", 13 => '1' & x"37", 14 => '1' & x"2D",
-        15 => '1' & x"33", 16 => '1' & x"35", 17 => '1' & x"54", 18 => '1' & x"20",
-        19 => '1' & x"46", 20 => '1' & x"50", 21 => '1' & x"47", 22 => '1' & x"41",
+        8  => '0' & x"80",
+        9  => '1' & x"41", 10 => '1' & x"52", 11 => '1' & x"54", 12 => '1' & x"59",
+        13 => '1' & x"20", 14 => '1' & x"41", 15 => '1' & x"37", 16 => '1' & x"2D",
+        17 => '1' & x"33", 18 => '1' & x"35", 19 => '1' & x"54", 20 => '1' & x"20",
+        21 => '1' & x"46", 22 => '1' & x"50", 23 => '1' & x"47", 24 => '1' & x"41",
 
         -- Dòng 2 (0xC0): "I2C LCD PCF8574 "
-        23 => '0' & x"C0",
-        24 => '1' & x"49", 25 => '1' & x"32", 26 => '1' & x"43", 27 => '1' & x"20",
-        28 => '1' & x"4C", 29 => '1' & x"43", 30 => '1' & x"44", 31 => '1' & x"20",
-        32 => '1' & x"50", 33 => '1' & x"43", 34 => '1' & x"46", 35 => '1' & x"38",
-        36 => '1' & x"35", 37 => '1' & x"37", 38 => '1' & x"34", 39 => '1' & x"20"
+        25 => '0' & x"C0",
+        26 => '1' & x"49", 27 => '1' & x"32", 28 => '1' & x"43", 29 => '1' & x"20",
+        30 => '1' & x"4C", 31 => '1' & x"43", 32 => '1' & x"44", 33 => '1' & x"20",
+        34 => '1' & x"50", 35 => '1' & x"43", 36 => '1' & x"46", 37 => '1' & x"38",
+        38 => '1' & x"35", 39 => '1' & x"37", 40 => '1' & x"34", 41 => '1' & x"20"
     );
 
     type state_type is (
@@ -79,7 +82,7 @@ begin
     en_bit   <= '1' when (nib_step = 0 or nib_step = 2) else '0';
 
     pcf_byte    <= nib_data & '1' & en_bit & '0' & rs;
-    wait_target <= CMD_WAIT_CYC when idx <= 5 else CHR_WAIT_CYC;
+    wait_target <= CMD_WAIT_CYC when idx <= 7 else CHR_WAIT_CYC;
 
     process(clk)
     begin
@@ -126,7 +129,7 @@ begin
                             cmd         <= C_WRITE;
                             din         <= pcf_byte;
                             cmd_valid_r <= '1';
-                            if nib_step = 3 then
+                            if nib_step = 3 or (idx <= 3 and nib_step = 1) then
                                 st <= S_SEND_STP;
                             else
                                 nib_step <= nib_step + 1;
