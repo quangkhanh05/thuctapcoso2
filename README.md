@@ -10,5 +10,5 @@
 
 ## Video Demo trên Kit Arty A7-35T
 
-https://github.com/quangkhanh05/thuctapcoso2/issues/1#issue-7329179166# Báo cáo Thực tập cơ sở 2
+
 https://github.com/quangkhanh05/thuctapcoso2/issues/2
